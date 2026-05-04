@@ -1,0 +1,70 @@
+{
+  "chain": [
+    {
+      "difficulty": 3,
+      "hash": "00005245a361209d91daa44257d20dda0abe8855d22a0543862427769bb89e53",
+      "index": 0,
+      "merkle_root": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "nonce": 736,
+      "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "timestamp": 0.0,
+      "transactions": []
+    },
+    {
+      "difficulty": 3,
+      "hash": "00021c8b2a8899f6567dc30c3bae1c29a64a3acc4cda109c7ebfc9f3e687c43b",
+      "index": 1,
+      "merkle_root": "56c479b8d3a3f3f82576d7e168711a6493b29c799f2e909d0e60b11f81bb2e65",
+      "nonce": 1309,
+      "previous_hash": "00005245a361209d91daa44257d20dda0abe8855d22a0543862427769bb89e53",
+      "timestamp": 1777858005.5345736,
+      "transactions": [
+        {
+          "amount": 12.5,
+          "memo": "Course lab credit",
+          "recipient": "Byron",
+          "sender": "Ada",
+          "timestamp": 1777858005.5345218,
+          "tx_id": "d1bbe06183a1b2bf788878536ccfc42bf60a6520f853970bc1ecfc930e25bdea"
+        },
+        {
+          "amount": 4.25,
+          "memo": "Peer review token",
+          "recipient": "Chen",
+          "sender": "Byron",
+          "timestamp": 1777858005.5345435,
+          "tx_id": "7d19f19524e837827d5dc8b33f3ad30da64fcd844af72667f059fccaf07dac1f"
+        }
+      ]
+    },
+    {
+      "difficulty": 3,
+      "hash": "000731f957d2bed0949d36195d675d69469ef60b5ccefb7ffe5bf5fad3bb5d66",
+      "index": 2,
+      "merkle_root": "b170ae0a2d33e32767c1f67b0d2de931f5e9f4086f6018a76feaba84fc496977",
+      "nonce": 6780,
+      "previous_hash": "00021c8b2a8899f6567dc30c3bae1c29a64a3acc4cda109c7ebfc9f3e687c43b",
+      "timestamp": 1777858005.5487535,
+      "transactions": [
+        {
+          "amount": 7.0,
+          "memo": "Merkle lesson reward",
+          "recipient": "Dana",
+          "sender": "Chen",
+          "timestamp": 1777858005.5487118,
+          "tx_id": "283425222f8fba97ffdceb67f7d3216f4f1a2028d171e0124262d500bc39545c"
+        },
+        {
+          "amount": 2.75,
+          "memo": "Hashing exercise",
+          "recipient": "Ada",
+          "sender": "Dana",
+          "timestamp": 1777858005.5487256,
+          "tx_id": "cc6394e20f6d3db2621a34139a98e8dc13fe7c836ec75711d4927ce0b3f27e4a"
+        }
+      ]
+    }
+  ],
+  "difficulty": 3,
+  "pending_transactions": []
+}
